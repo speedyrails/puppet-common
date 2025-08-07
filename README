@@ -1,4 +1,4 @@
-puppet module common
+  puppet module common
 ====================
 
 written by David Schmitt
